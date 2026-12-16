@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:16:01.494129+00:00",
+  "updated_at": "2026-12-16T05:57:35.851080+00:00",
   "events": [
     {
       "id": "kctf-lisathon2026-:-adapt(attack-&-defense-arena-for-platform-threats)",
@@ -38,16 +38,6 @@
       "finish": "2026-11-01T00:00:00+09:00",
       "url": "http://k-ctf.org/contests/6ad7412c5c2458c278b68c1f",
       "format": "주최:울산정보보호지원센터",
-      "weight": 0.0,
-      "source": "kctf"
-    },
-    {
-      "id": "kctf-2026-제2회-영남권-사이버-공격-방어-대회",
-      "title": "2026 제2회 영남권 사이버 공격 방어 대회",
-      "start": "2026-10-14T00:00:00+09:00",
-      "finish": "2026-10-15T00:00:00+09:00",
-      "url": "http://k-ctf.org/contests/6aaba42311c4d10a2394911e",
-      "format": "주최:국가정보원 지부, 부산광역시, 한국남부발전, 한국동서발전, 한국남동발전, 한국주택금융공사, 영남정보보호영재교육원",
       "weight": 0.0,
       "source": "kctf"
     }
