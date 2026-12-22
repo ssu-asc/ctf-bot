@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-22T08:45:45.060297+00:00",
+  "updated_at": "2026-12-22T16:12:01.291879+00:00",
   "events": [
+    {
+      "id": "kctf-holyshield-2027",
+      "title": "HOLYSHIELD 2027",
+      "start": "2027-01-23T00:00:00+09:00",
+      "finish": "2027-01-24T00:00:00+09:00",
+      "url": "http://k-ctf.org/contests/6b2a3bb3a744645a7de2e284",
+      "format": "주최:CAT-Security",
+      "weight": 0.0,
+      "source": "kctf"
+    },
     {
       "id": "kctf-lisathon2026-:-adapt(attack-&-defense-arena-for-platform-threats)",
       "title": "LISAthon2026 : ADAPT(Attack & Defense Arena for Platform Threats)",
